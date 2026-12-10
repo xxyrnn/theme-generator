@@ -1,0 +1,29 @@
+{
+    "checksum": "None",
+    "wallpaper": "~/.config/themes/{{ theme_name }}/wallpaper.jpg",
+    "alpha": "100",
+
+    "special": {
+        "background": "#{{ bg0 }}",
+        "foreground": "#{{ fg }}",
+        "cursor": "#{{ fg }}"
+    },
+    "colors": {
+        "color0": "#{{ bg1 }}",
+        "color1": "#{{ red }}",
+        "color2": "#{{ green }}",
+        "color3": "#{{ yellow }}",
+        "color4": "#{{ blue }}",
+        "color5": "#{{ purple }}",
+        "color6": "#{{ cyan }}",
+        "color7": "#{{ grey0 }}",
+        "color8": "#{{ bg3 }}",
+        "color9": "#{{ red }}",
+        "color10": "#{{ green }}",
+        "color11": "#{{ yellow }}",
+        "color12": "#{{ blue }}",
+        "color13": "#{{ purple }}",
+        "color14": "#{{ cyan }}",
+        "color15": "#{{ grey1 }}"
+    }
+}
