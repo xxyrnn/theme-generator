@@ -1,5 +1,7 @@
 # Theme Generator
 
+## Instructions
+
 - python script that calls subscripts
   - reads `colors.json` and passes as argument to subscripts
   - one subscript for every type of file
