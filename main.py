@@ -142,9 +142,7 @@ if __name__ == "__main__":
     THEMES_DIR = os.path.join(CONFIG_DIR, "themes")
 
     if not os.path.isdir(THEMES_DIR):
-        print(f"[!] ERROR - {THEMES_DIR}: directory not found", file=sys.stderr)
-        print("\tRun `mkdir ~/.config/themes` to create it", file=sys.stderr)
-        exit(1)
+        os.mkdir(THEMES_DIR)
 
     err = Main(THEMES_DIR).main()
 
