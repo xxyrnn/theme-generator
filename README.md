@@ -1,6 +1,6 @@
 # Theme Generator
 
-> [!WARNING]
+> [!NOTE]
 > This is just a preview version. I'm thinking about rewriting it in Rust, considered its better
 > aspects compared to Python. It might or might not be a thing, I will decide in the future.
 
